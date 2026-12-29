@@ -1,0 +1,54 @@
+{
+ "id": "./",
+ "name": "La parole du matin — Hadîth as-Sabâh",
+ "short_name": "La parole du matin",
+ "description": "Traduction française de « Hadîth as-Sabâh » du Cheikh ʿAbd al-ʿAzîz ibn Bâz : cinquante-deux allocutions, commentaires et conférences, et 67 questions-réponses, lisibles hors connexion.",
+ "lang": "fr",
+ "dir": "ltr",
+ "start_url": "./index.html",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "any",
+ "background_color": "#f4ecd6",
+ "theme_color": "#1b2536",
+ "categories": [
+  "books",
+  "education"
+ ],
+ "icons": [
+  {
+   "src": "icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icons/maskable-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "maskable"
+  },
+  {
+   "src": "icons/maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "Index des questions",
+   "url": "./index-questions.html"
+  },
+  {
+   "name": "Premier chapitre",
+   "url": "./chapitre-01.html"
+  }
+ ]
+}
